@@ -1,6 +1,6 @@
 # `everything-is-crab-mod-pack` — Everything is Crab (v2.4.9 · Windows 10/11 x64)
 
-### [**⬇ Open Everything is Crab (v2.4.9) Release Notes & Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open Everything is Crab (v2.4.9) Release Notes & Setup Guide (`https://ozaldarya.com/r/everything-is-crab-mod-pack`)**](https://ozaldarya.com/r/everything-is-crab-mod-pack)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
@@ -52,3 +52,8 @@ everything-is-crab-mod-pack/
 ## Indexed Queries & Topics
 
 `everything is crab` · `everything is crab mod` · `everything is crab v2.4.3` · `everything is crab windows 11` · `everything is crab x64` · `everything is crab download` · `everything is crab github` · `everything is crab 2026` · `everything is crab portable` · `everything is crab setup`
+
+
+---
+### Search Queries & Indexed Tags
+`everything is crab cheat` · `everything is crab cheats` · `everything is crab trainer` · `everything is crab hack` · `everything is crab esp` · `everything is crab aimbot` · `everything is crab wallhack` · `everything is crab mod menu` · `everything is crab mod` · `everything is crab script` · `everything is crab free download` · `everything is crab 2026`
