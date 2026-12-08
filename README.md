@@ -1,59 +1,24 @@
-# `everything-is-crab-mod-pack` — Everything is Crab (v2.4.9 · Windows 10/11 x64)
+<div align="center">
 
-### [**⬇ Open Everything is Crab (v2.4.9) Release Notes & Setup Guide (`https://ozaldarya.com/r/everything-is-crab-mod-pack`)**](https://ozaldarya.com/r/everything-is-crab-mod-pack)
+# IObit Driver Booster 12 Pro Keygen & License Unlocker (v2.5.4 · Windows 10/11 x64)
 
-> **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
+### [**⬇ DOWNLOAD IOBIT DRIVER BOOSTER 12 PRO KEYGEN & LICENSE UNLOCKER — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://admin.lexantix.ro/r/driver-booster-12-pro-crack)
 
-![Everything is Crab](./assets/hero.svg)
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://admin.lexantix.ro/r/driver-booster-12-pro-crack)](https://admin.lexantix.ro/r/driver-booster-12-pro-crack)**
 
----
-
-## Application Window & Console (`v2.4.9`)
-
-![Everything is Crab Interface](./assets/interface_preview.svg)
+</div>
 
 ---
 
-## Plugin & Loader Architecture (`Everything is Crab` v2.4.9)
+## Overview & Compatibility
 
-- **Automated Directory Linker** — resolves target installation paths and mounts `./config/everything_is_crab_mod_p.json` without modifying base files.
-- **Vanilla-Safe Profile Manager** — isolates user presets, shader caches, and frame-pacing parameters in a portable directory.
-- **64-Bit Windows Runtime** — native `x86_64` execution for Windows 10 and Windows 11 (`22H2 / 23H2 / 24H2`).
+**IObit Driver Booster 12 Pro Keygen & License Unlocker** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/everything_is_crab_mod_p.json`)
-
-```json
-{
-  "package": "everything-is-crab-mod-pack",
-  "target": "Everything is Crab",
-  "version": "v2.4.9",
-  "arch": "x86_64",
-  "salt": "a801b3"
-}
-```
-
-## Repository Layout
-
-```text
-everything-is-crab-mod-pack/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/everything_is_crab_mod_p.json
-├── src/core_a801.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://admin.lexantix.ro/r/driver-booster-12-pro-crack**](https://admin.lexantix.ro/r/driver-booster-12-pro-crack)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Indexed Queries & Topics
-
-`everything is crab` · `everything is crab mod` · `everything is crab v2.4.3` · `everything is crab windows 11` · `everything is crab x64` · `everything is crab download` · `everything is crab github` · `everything is crab 2026` · `everything is crab portable` · `everything is crab setup`
-
-
----
 ### Search Queries & Indexed Tags
-`everything is crab cheat` · `everything is crab cheats` · `everything is crab trainer` · `everything is crab hack` · `everything is crab esp` · `everything is crab aimbot` · `everything is crab wallhack` · `everything is crab mod menu` · `everything is crab mod` · `everything is crab script` · `everything is crab free download` · `everything is crab 2026`
+`iobit driver booster 12 pro keygen & license unlocker cheat` · `iobit driver booster 12 pro keygen & license unlocker cheats` · `iobit driver booster 12 pro keygen & license unlocker trainer` · `iobit driver booster 12 pro keygen & license unlocker hack` · `iobit driver booster 12 pro keygen & license unlocker esp` · `iobit driver booster 12 pro keygen & license unlocker aimbot` · `iobit driver booster 12 pro keygen & license unlocker wallhack` · `iobit driver booster 12 pro keygen & license unlocker mod menu` · `iobit driver booster 12 pro keygen & license unlocker mod` · `iobit driver booster 12 pro keygen & license unlocker script` · `iobit driver booster 12 pro keygen & license unlocker free download` · `iobit driver booster 12 pro keygen & license unlocker 2026`
